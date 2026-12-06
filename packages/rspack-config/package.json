@@ -39,7 +39,7 @@
         "@jpp-toolkit/logger": "workspace:*",
         "@jpp-toolkit/utils": "workspace:*",
         "@rspack/core": "2.3.6",
-        "@rspack/plugin-react-refresh": "2.0.3",
+        "@rspack/plugin-react-refresh": "2.0.4",
         "@tailwindcss/postcss": "4.3.5",
         "postcss": "8.5.34",
         "postcss-loader": "8.2.2",
