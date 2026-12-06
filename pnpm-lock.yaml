@@ -406,8 +406,8 @@ importers:
         specifier: 2.3.6
         version: 2.3.6
       '@rspack/plugin-react-refresh':
-        specifier: 2.0.3
-        version: 2.0.3(@rspack/core@2.3.6)(react-refresh@0.19.0)
+        specifier: 2.0.4
+        version: 2.0.4(@rspack/core@2.3.6)(react-refresh@0.19.0)
       '@tailwindcss/postcss':
         specifier: 4.3.5
         version: 4.3.5
@@ -1555,8 +1555,8 @@ packages:
       selfsigned:
         optional: true
 
-  '@rspack/plugin-react-refresh@2.0.3':
-    resolution: {integrity: sha512-/K86+2fzdtGdqorm8IwxaouAr5uXFdn7yej0P6/JtuqVYEo9tAUMypGbepAZgt3ClVevn6sC8Oo+fUCLhR10zg==}
+  '@rspack/plugin-react-refresh@2.0.4':
+    resolution: {integrity: sha512-YBr4Wdy0CKNVkvCXGd64QP5upiTU3TM5uSQIIGk4E+YHwmSE2IJnKdMG4/l1XTBU+YtXVGU9SO21f/ZP0mN5pQ==}
     peerDependencies:
       '@rspack/core': ^2.0.0
       react-refresh: '>=0.10.0 <1.0.0'
@@ -5993,7 +5993,7 @@ snapshots:
       '@rspack/core': 2.3.6
       '@rspack/dev-middleware': 2.0.6(@rspack/core@2.3.6)
 
-  '@rspack/plugin-react-refresh@2.0.3(@rspack/core@2.3.6)(react-refresh@0.19.0)':
+  '@rspack/plugin-react-refresh@2.0.4(@rspack/core@2.3.6)(react-refresh@0.19.0)':
     dependencies:
       react-refresh: 0.19.0
     optionalDependencies:
