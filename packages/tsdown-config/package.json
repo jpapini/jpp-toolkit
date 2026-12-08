@@ -36,7 +36,7 @@
         "build": "build-lib"
     },
     "devDependencies": {
-        "tsdown": "0.23.8"
+        "tsdown": "0.23.9"
     },
     "peerDependencies": {
         "tsdown": "0.22 || 0.23"
