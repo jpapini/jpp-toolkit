@@ -48,7 +48,7 @@
         "@rspack/dev-server": "2.2.3"
     },
     "devDependencies": {
-        "oclif": "4.24.0"
+        "oclif": "6.0.19"
     },
     "packageManager": "pnpm@11.29.1",
     "engines": {
