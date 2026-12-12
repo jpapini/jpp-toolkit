@@ -11,10 +11,10 @@
     "dependencies": {
         "tsdown": "0.23.10"
     },
-    "packageManager": "pnpm@11.29.1",
+    "packageManager": "pnpm@12.29.0",
     "engines": {
         "node": "24",
-        "pnpm": "11"
+        "pnpm": "12"
     },
     "volta": {
         "extends": "../../package.json"
