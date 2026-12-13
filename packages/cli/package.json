@@ -55,7 +55,7 @@
     },
     "devDependencies": {
         "oclif": "4.24.0",
-        "tsx": "4.23.15"
+        "tsx": "4.23.16"
     },
     "packageManager": "pnpm@11.29.1",
     "engines": {
