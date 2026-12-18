@@ -54,7 +54,7 @@
         "@oclif/plugin-help": "6.3.0"
     },
     "devDependencies": {
-        "oclif": "4.24.0",
+        "oclif": "6.0.20",
         "tsx": "4.23.16"
     },
     "packageManager": "pnpm@11.29.1",
