@@ -46,7 +46,7 @@
         "rimraf": "6.1.5"
     },
     "devDependencies": {
-        "oclif": "4.24.0"
+        "oclif": "6.0.20"
     },
     "packageManager": "pnpm@11.29.1",
     "engines": {
