@@ -236,8 +236,8 @@ importers:
         specifier: 2.3.7
         version: 2.3.7
       '@rspack/dev-server':
-        specifier: 2.2.4
-        version: 2.2.4(@rspack/core@2.3.7)
+        specifier: 2.2.5
+        version: 2.2.5(@rspack/core@2.3.7)
     devDependencies:
       oclif:
         specifier: 4.24.0
@@ -280,8 +280,8 @@ importers:
         specifier: 2.3.7
         version: 2.3.7
       '@rspack/dev-server':
-        specifier: 2.2.4
-        version: 2.2.4(@rspack/core@2.3.7)
+        specifier: 2.2.5
+        version: 2.2.5(@rspack/core@2.3.7)
     devDependencies:
       oclif:
         specifier: 4.24.0
@@ -1533,8 +1533,8 @@ packages:
       '@rspack/core':
         optional: true
 
-  '@rspack/dev-server@2.2.4':
-    resolution: {integrity: sha512-YDyE+64APxDq4gnRSgkkN4c2XOaaZk5I7NwzJowZ2W32IKou68oVRUXcXXR5ZoZwBtInIEp1S+sLwZn2BBOH8w==}
+  '@rspack/dev-server@2.2.5':
+    resolution: {integrity: sha512-81MJm2gIogWLFC72KDRcdUbx0UU42QPmRWMPqQiLzu2cV9vaWJXOYUaspYkvUKHRPNE3hQUQUGnLxW1+yLjG4Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@rspack/core': ^2.0.0
@@ -5830,7 +5830,7 @@ snapshots:
     optionalDependencies:
       '@rspack/core': 2.3.7
 
-  '@rspack/dev-server@2.2.4(@rspack/core@2.3.7)':
+  '@rspack/dev-server@2.2.5(@rspack/core@2.3.7)':
     dependencies:
       '@rspack/core': 2.3.7
       '@rspack/dev-middleware': 2.0.7(@rspack/core@2.3.7)
